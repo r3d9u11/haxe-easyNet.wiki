@@ -1,4 +1,4 @@
-TcpSocket
+# TcpSocket
 * Properties
   * inputBufferSize : Int
   * dataStream : NetworkStream
