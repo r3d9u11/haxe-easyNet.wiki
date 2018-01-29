@@ -1,4 +1,4 @@
-#NetworkStream
+# NetworkStream
 * Properties
   * canRead : Bool
   * canWrite : Bool
