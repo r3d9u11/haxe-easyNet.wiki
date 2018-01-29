@@ -1,0 +1,20 @@
+TelnetServer
+* Properties
+  * telnetControlChar : String
+* Events
+  * onClientBeforeConnect (client:ITcpClient) : Void
+  * onClientAfterConnect (clientGuid:String) : Void
+  * onClientAuthSucceed (client:TelnetClient) : Void
+  * onClientAuthFailed (client:TelnetClient) : Void
+  * onClientData (clientGuid:String, data:haxe.io.Bytes) : Void
+  * onClientText (clientGuid:String, text:String) : Void
+* Service methods
+  * telnetAuthProc (login:String, password:String) : Bool
+* Initialization methods
+  * new (?tcpListener:TcpSocket, ?inputBufferSize:Int)
+  * start (host:sys.net.Host, port:Int) : Bool
+  * stop () : Void
+* Connection methods
+  * disconnectAll () : Void
+  * disconnect (clientGuid:String) : Void
+* Data sending methods
