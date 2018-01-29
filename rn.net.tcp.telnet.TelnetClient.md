@@ -1,4 +1,4 @@
-TelnetClient
+# TelnetClient
 * Properties
   * connected : Bool
   * telnetControlChar : String
