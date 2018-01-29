@@ -24,3 +24,6 @@
 * disconnect (clientGuid:String) : Void
 
 ## Data sending methods
+* sendData (clientGuid:String, data:Bytes) : Bool
+* sendText (clientGuid:String, text:String) : Bool
+* sendTextLine (clientGuid:String, text:String) : Bool
