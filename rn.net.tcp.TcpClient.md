@@ -17,3 +17,5 @@
 * sendTextLine (text:String)
 
 ## Data reading methods
+* readData (notEmpty:Bool = true, readLine:Bool = false) : haxe.io.Bytes
+* readText (notEmpty:Bool = true, readLine:Bool = false) : String
