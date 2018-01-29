@@ -1,9 +1,9 @@
 * Data Streaming
   * rn.net.io.NetworkStream
 * TCP
-  * TcpSocket
-  * TcpClient
-  * TcpServer
+  * rn.net.tcp.TcpSocket
+  * rn.net.tcp.TcpClient
+  * rn.net.tcp.TcpServer
   * Telnet
-    * TelnetClient
-    * TelnetServer
+    * rn.net.tcp.telnet.TelnetClient
+    * rn.net.tcp.telnet.TelnetServer
