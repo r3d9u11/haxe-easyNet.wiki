@@ -19,6 +19,7 @@
 * disconnect ()
 
 ## Data sending methods
+* sendByte (data:Int)
 * sendData (data:Bytes)
 * sendText (text:String)
 * sendTextLine (text:String)
