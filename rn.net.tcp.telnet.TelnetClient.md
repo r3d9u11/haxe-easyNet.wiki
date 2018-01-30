@@ -5,6 +5,7 @@
 * connected : Bool
 * telnetControlChar : String
 * telnetSendWaiting : Float
+* telnetResponseWaiting : Float
 * telnetEndLineChar : String
 * telnetLogin : String
 * telnetPassword : String
@@ -30,3 +31,4 @@
 ## Data reading methods
 * readData (notEmpty:Bool = true, readLine:Bool = false) : haxe.io.Bytes
 * readText (notEmpty:Bool = true, readLine:Bool = false) : String
+* telnetResponse (?request:String) : String
