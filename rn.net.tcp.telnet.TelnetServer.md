@@ -1,7 +1,7 @@
 # TelnetServer
 
 ## Properties
-* telnetControlChar : String
+* telnetWelcome : String
 
 ## Events
 * onClientBeforeConnect (client:ITcpClient) : Void
