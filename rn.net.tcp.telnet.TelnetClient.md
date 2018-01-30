@@ -1,5 +1,6 @@
 # TelnetClient
 [Source](../blob/master/easyNet/rn/net/tcp/telnet/TelnetClient.hx#L1)
+
 ## Properties
 * connected : Bool
 * telnetControlChar : String
