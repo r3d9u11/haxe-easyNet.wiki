@@ -3,6 +3,7 @@
 ## Events
 * onClientBeforeConnect (client:ITcpClient) : Void
 * onClientAfterConnect (clientGuid:String) : Void
+* onClientDisconnect (clientGuid:String) : Void
 * onClientData (clientGuid:String, data:haxe.io.Bytes) : Void
 * onClientText (clientGuid:String, text:String) : Void
 
@@ -11,7 +12,7 @@
 
 ## Initialization methods
 * new (?tcpListener:TcpSocket, ?inputBufferSize:Int)
-* start (host:sys.net.Host, port:Int) : Bool
+* start (host:sys.net.Host, port:Int, ?clientsAutochecking:Bool) : Bool
 * stop () : Void
 
 ## Connection methods
