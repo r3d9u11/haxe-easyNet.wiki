@@ -8,7 +8,7 @@
 * onClientText (clientGuid:String, text:String) : Void
 
 ## Service methods
-* clientCheckingProc (client:ITcpClient)
+* clientCheckingProc (client:ITcpClient) : Bool
 
 ## Initialization methods
 * new (?tcpListener:TcpSocket, ?inputBufferSize:Int)
