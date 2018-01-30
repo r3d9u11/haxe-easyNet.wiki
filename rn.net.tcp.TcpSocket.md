@@ -1,4 +1,5 @@
 # TcpSocket
+[Source](../blob/master/easyNet/rn/net/tcp/TcpSocket.hx#L1)
 
 ## Properties
 * inputBufferSize : Int
