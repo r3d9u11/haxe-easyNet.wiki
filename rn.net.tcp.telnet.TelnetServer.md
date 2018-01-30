@@ -1,5 +1,5 @@
 # TelnetServer
-[Source](../../blob/master/easyNet/rn/net/tcp/telnet/TelnetServer.hx)
+[Source](../blob/master/easyNet/rn/net/tcp/telnet/TelnetServer.hx#L1)
 
 ## Properties
 * telnetWelcome : String
