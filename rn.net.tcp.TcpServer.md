@@ -1,5 +1,8 @@
 # TcpServer
 
+## Properties
+* started : Bool
+
 ## Events
 * onClientBeforeConnect (client:ITcpClient) : Void
 * onClientAfterConnect (clientGuid:String) : Void
