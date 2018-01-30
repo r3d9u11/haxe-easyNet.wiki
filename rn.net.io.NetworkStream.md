@@ -1,4 +1,5 @@
 # NetworkStream
+[Source](../blob/master/easyNet/rn/net/io/NetworkStream.hx#L1)
 
 ## Properties
 * canRead : Bool
