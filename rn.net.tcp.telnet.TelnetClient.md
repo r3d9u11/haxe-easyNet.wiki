@@ -3,6 +3,8 @@
 ## Properties
 * connected : Bool
 * telnetControlChar : String
+* telnetSendWaiting : Float
+* telnetEndLineChar : String
 * telnetLogin : String
 * telnetPassword : String
 
