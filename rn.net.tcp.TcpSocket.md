@@ -14,8 +14,8 @@
 
 ## Connection methods
 * accept () : TcpSocket
-* bind ([Host](https://api.haxe.org/sys/net/Host.html):[Host](https://api.haxe.org/sys/net/Host.html), port:[Int](https://api.haxe.org/Int.html), ?count:[Int](https://api.haxe.org/Int.html)) : [Bool](https://haxe.org/manual/types-bool.html)
+* bind (host:[Host](https://api.haxe.org/sys/net/Host.html), port:[Int](https://api.haxe.org/Int.html), ?count:[Int](https://api.haxe.org/Int.html)) : [Bool](https://haxe.org/manual/types-bool.html)
 * rebind (?count:[Int](https://api.haxe.org/Int.html)) : [Bool](https://haxe.org/manual/types-bool.html)
-* connect ([Host](https://api.haxe.org/sys/net/Host.html):[Host](https://api.haxe.org/sys/net/Host.html), port:[Int](https://api.haxe.org/Int.html)) : [Bool](https://haxe.org/manual/types-bool.html)
+* connect (host:[Host](https://api.haxe.org/sys/net/Host.html), port:[Int](https://api.haxe.org/Int.html)) : [Bool](https://haxe.org/manual/types-bool.html)
 * reconnect () : [Bool](https://haxe.org/manual/types-bool.html)
 * close () : [Void](https://api.haxe.org/Void.html)
