@@ -10,7 +10,7 @@
 * dataTransferTimeout : [Float](https://api.haxe.org/Float.html)
 
 ## Initialization methods
-* new (?[Socket](https://api.haxe.org/sys/net/Socket.html):[Socket](https://api.haxe.org/sys/net/Socket.html), ?inputBufferSize:[Int](https://api.haxe.org/Int.html))
+* new (?socket:[Socket](https://api.haxe.org/sys/net/Socket.html), ?inputBufferSize:[Int](https://api.haxe.org/Int.html))
 
 ## Connection methods
 * accept () : TcpSocket
