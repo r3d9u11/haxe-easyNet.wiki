@@ -9,8 +9,8 @@
 
 ## Initialization methods
 * new (?inputBufferSize:[Int](https://api.haxe.org/Int.html))
-* setStream (inputStream:Input, outputStream:Output) : [Void](https://api.haxe.org/Void.html)
-* setSocketStream (socket:sys.net.Socket) : [Void](https://api.haxe.org/Void.html)
+* setStream (inputStream:[Input](https://api.haxe.org/haxe/io/Input.html), outputStream:[Output](https://api.haxe.org/haxe/io/Output.html)) : [Void](https://api.haxe.org/Void.html)
+* setSocketStream (socket:[Socket](https://api.haxe.org/sys/net/Socket.html)) : [Void](https://api.haxe.org/Void.html)
 * close () : [Void](https://api.haxe.org/Void.html)
 
 ## Data reading methods
