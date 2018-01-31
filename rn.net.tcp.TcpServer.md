@@ -2,28 +2,28 @@
 [Source](../blob/master/easyNet/rn/net/tcp/TcpServer.hx#L1)
 
 ## Properties
-* started : Bool
+* started : [Bool](https://haxe.org/manual/types-bool.html)
 
 ## Events
-* onClientBeforeConnect (client:ITcpClient) : Void
-* onClientAfterConnect (clientGuid:String) : Void
-* onClientDisconnect (clientGuid:String) : Void
-* onClientData (clientGuid:String, data:haxe.io.Bytes) : Void
-* onClientText (clientGuid:String, text:String) : Void
+* onClientBeforeConnect (client:ITcpClient) : [Void](https://api.haxe.org/Void.html)
+* onClientAfterConnect (clientGuid:[String](https://api.haxe.org/String.html)) : [Void](https://api.haxe.org/Void.html)
+* onClientDisconnect (clientGuid:[String](https://api.haxe.org/String.html)) : [Void](https://api.haxe.org/Void.html)
+* onClientData (clientGuid:[String](https://api.haxe.org/String.html), data:[Bytes](https://api.haxe.org/haxe/io/Bytes.html)) : [Void](https://api.haxe.org/Void.html)
+* onClientText (clientGuid:[String](https://api.haxe.org/String.html), text:[String](https://api.haxe.org/String.html)) : [Void](https://api.haxe.org/Void.html)
 
 ## Service methods
-* clientCheckingProc (client:ITcpClient) : Bool
+* clientCheckingProc (client:ITcpClient) : [Bool](https://haxe.org/manual/types-bool.html)
 
 ## Initialization methods
 * new (?tcpListener:TcpSocket, ?inputBufferSize:Int)
-* start (host:sys.net.Host, port:Int, ?clientsAutochecking:Bool) : Bool
-* stop () : Void
+* start (host:sys.net.Host, port:[Int](https://api.haxe.org/Int.html), ?clientsAutochecking:[Bool](https://haxe.org/manual/types-bool.html)) : [Bool](https://haxe.org/manual/types-bool.html)
+* stop () : [Void](https://api.haxe.org/Void.html)
 
 ## Connection methods
-* disconnectAll () : Void
-* disconnect (clientGuid:String) : Void
+* disconnectAll () : [Void](https://api.haxe.org/Void.html)
+* disconnect (clientGuid:String) : [Void](https://api.haxe.org/Void.html)
 
 ## Data sending methods
-* sendData (clientGuid:String, data:Bytes) : Bool
-* sendText (clientGuid:String, text:String) : Bool
-* sendTextLine (clientGuid:String, text:String) : Bool
+* sendData (clientGuid:[String](https://api.haxe.org/String.html), data:[Bytes](https://api.haxe.org/haxe/io/Bytes.html)) : [Bool](https://haxe.org/manual/types-bool.html)
+* sendText (clientGuid:[String](https://api.haxe.org/String.html), text:[String](https://api.haxe.org/String.html)) : [Bool](https://haxe.org/manual/types-bool.html)
+* sendTextLine (clientGuid:String, text:[String](https://api.haxe.org/String.html)) : [Bool](https://haxe.org/manual/types-bool.html)
