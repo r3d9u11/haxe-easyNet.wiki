@@ -15,7 +15,7 @@
 * clientCheckingProc (client:ITcpClient) : [Bool](https://haxe.org/manual/types-bool.html)
 
 ## Initialization methods
-* new (?tcpListener:[TcpSocket](rn.net.tcp.TcpSocket), ?inputBufferSize:[Int](https://api.haxe.org/Int.html))
+* new (?tcpListener:[TcpSocket](rn.net.tcp.TcpSocket#tcpsocket), ?inputBufferSize:[Int](https://api.haxe.org/Int.html))
 * start (host:sys.net.Host, port:[Int](https://api.haxe.org/Int.html), ?clientsAutochecking:[Bool](https://haxe.org/manual/types-bool.html)) : [Bool](https://haxe.org/manual/types-bool.html)
 * stop () : [Void](https://api.haxe.org/Void.html)
 
