@@ -11,7 +11,7 @@
 * new (?inputBufferSize:[Int](https://api.haxe.org/Int.html))
 * setStream (inputStream:Input, outputStream:Output) : [Void](https://api.haxe.org/Void.html)
 * setSocketStream (socket:sys.net.Socket) : [Void](https://api.haxe.org/Void.html)
-* close ()
+* close () : [Void](https://api.haxe.org/Void.html)
 
 ## Data reading methods
 * refill (force:[Bool](https://haxe.org/manual/types-bool.html) = false) : [Void](https://api.haxe.org/Void.html)
