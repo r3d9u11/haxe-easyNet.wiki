@@ -4,7 +4,7 @@
 ## Properties
 * inputBufferSize : [Int](https://api.haxe.org/Int.html)
 * dataStream : [NetworkStream](rn.net.io.NetworkStream#networkstream)
-* endPoint : EndPoint
+* endPoint : [EndPoint](../blob/master/easyNet/rn/net/tcp/TcpSocket.hx#L7)
 * connected : [Bool](https://haxe.org/manual/types-bool.html)
 * connectTimeout : [Float](https://api.haxe.org/Float.html)
 * dataTransferTimeout : [Float](https://api.haxe.org/Float.html)
