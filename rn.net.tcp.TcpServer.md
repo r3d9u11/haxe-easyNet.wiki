@@ -26,4 +26,4 @@
 ## Data sending methods
 * sendData (clientGuid:[String](https://api.haxe.org/String.html), data:[Bytes](https://api.haxe.org/haxe/io/Bytes.html)) : [Bool](https://haxe.org/manual/types-bool.html)
 * sendText (clientGuid:[String](https://api.haxe.org/String.html), text:[String](https://api.haxe.org/String.html)) : [Bool](https://haxe.org/manual/types-bool.html)
-* sendTextLine (clientGuid:String, text:[String](https://api.haxe.org/String.html)) : [Bool](https://haxe.org/manual/types-bool.html)
+* sendTextLine (clientGuid:[String](https://api.haxe.org/String.html), text:[String](https://api.haxe.org/String.html)) : [Bool](https://haxe.org/manual/types-bool.html)
