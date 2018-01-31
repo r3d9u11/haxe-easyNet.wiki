@@ -13,7 +13,7 @@
 * new (?socket:[Socket](https://api.haxe.org/sys/net/Socket.html), ?inputBufferSize:[Int](https://api.haxe.org/Int.html))
 
 ## Connection methods
-* accept () : TcpSocket
+* accept () : [TcpSocket](rn.net.tcp.TcpSocket#tcpsocket)
 * bind (host:[Host](https://api.haxe.org/sys/net/Host.html), port:[Int](https://api.haxe.org/Int.html), ?count:[Int](https://api.haxe.org/Int.html)) : [Bool](https://haxe.org/manual/types-bool.html)
 * rebind (?count:[Int](https://api.haxe.org/Int.html)) : [Bool](https://haxe.org/manual/types-bool.html)
 * connect (host:[Host](https://api.haxe.org/sys/net/Host.html), port:[Int](https://api.haxe.org/Int.html)) : [Bool](https://haxe.org/manual/types-bool.html)
