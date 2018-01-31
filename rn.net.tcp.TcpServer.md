@@ -21,7 +21,7 @@
 
 ## Connection methods
 * disconnectAll () : [Void](https://api.haxe.org/Void.html)
-* disconnect (clientGuid:String) : [Void](https://api.haxe.org/Void.html)
+* disconnect (clientGuid:[String](https://api.haxe.org/String.html)) : [Void](https://api.haxe.org/Void.html)
 
 ## Data sending methods
 * sendData (clientGuid:[String](https://api.haxe.org/String.html), data:[Bytes](https://api.haxe.org/haxe/io/Bytes.html)) : [Bool](https://haxe.org/manual/types-bool.html)
