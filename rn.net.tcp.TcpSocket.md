@@ -4,7 +4,7 @@
 ## Properties
 * inputBufferSize : [Int](https://api.haxe.org/Int.html)
 * dataStream : NetworkStream
-* endPo[Int](https://api.haxe.org/Int.html) : EndPo[Int](https://api.haxe.org/Int.html)
+* endPoint : EndPoint
 * connected : [Bool](https://haxe.org/manual/types-bool.html)
 * connectTimeout : [Float](https://api.haxe.org/Float.html)
 * dataTransferTimeout : [Float](https://api.haxe.org/Float.html)
