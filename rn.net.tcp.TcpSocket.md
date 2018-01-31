@@ -3,7 +3,7 @@
 
 ## Properties
 * inputBufferSize : [Int](https://api.haxe.org/Int.html)
-* dataStream : NetworkStream
+* dataStream : [NetworkStream](rn.net.io.NetworkStream#networkstream)
 * endPoint : EndPoint
 * connected : [Bool](https://haxe.org/manual/types-bool.html)
 * connectTimeout : [Float](https://api.haxe.org/Float.html)
