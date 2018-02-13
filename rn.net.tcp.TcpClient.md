@@ -2,22 +2,22 @@
 [Source](../blob/master/easyNet/rn/net/tcp/TcpClient.hx#L1)
 
 ## Properties
-* connected : Bool
+* connected : [Bool](https://haxe.org/manual/types-bool.html)
 
 ## Initialization methods
-* new (?tcpSocket:TcpSocket, ?inputBufferSize:Int)
+* new (?tcpSocket:[TcpSocket](rn.net.tcp.TcpSocket#tcpsocket), ?inputBufferSize:[Int](https://api.haxe.org/Int.html))
 
 ## Connection methods
-* connect (host:Host, port:Int)
-* reconnect ()
-* disconnect ()
+* connect (host:[Host](https://api.haxe.org/sys/net/Host.html), port:[Int](https://api.haxe.org/Int.html))
+* reconnect () : [Bool](https://haxe.org/manual/types-bool.html)
+* disconnect () : [Void](https://api.haxe.org/Void.html)
 
 ## Data sending methods
-* sendByte (data:Int)
-* sendData (data:Bytes)
-* sendText (text:String)
-* sendTextLine (text:String)
+* sendByte (data:[Int](https://api.haxe.org/Int.html)) : [Bool](https://haxe.org/manual/types-bool.html)
+* sendData (data:[Bytes](https://api.haxe.org/haxe/io/Bytes.html)) : [Bool](https://haxe.org/manual/types-bool.html)
+* sendText (text:[String](https://api.haxe.org/String.html)) : [Bool](https://haxe.org/manual/types-bool.html)
+* sendTextLine (text:[String](https://api.haxe.org/String.html)) : [Bool](https://haxe.org/manual/types-bool.html)
 
 ## Data reading methods
-* readData (notEmpty:Bool = true, readLine:Bool = false) : haxe.io.Bytes
-* readText (notEmpty:Bool = true, readLine:Bool = false) : String
+* readData (notEmpty:[Bool](https://haxe.org/manual/types-bool.html) = true, readLine:[Bool](https://haxe.org/manual/types-bool.html) = false) : [Bytes](https://api.haxe.org/haxe/io/Bytes.html)
+* readText (notEmpty:[Bool](https://haxe.org/manual/types-bool.html) = true, readLine:[Bool](https://haxe.org/manual/types-bool.html) = false) : [String](https://api.haxe.org/String.html)
